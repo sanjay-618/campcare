@@ -1,0 +1,35 @@
+[
+  {
+    "id": "u1",
+    "name": "Demo Student",
+    "username": "student",
+    "email": "student@example.com",
+    "password": "student123",
+    "role": "student",
+    "register_no": "26BCG043",
+    "department": "BSc CS with Cognitive Systems",
+    "year": "I"
+  },
+  {
+    "id": "u2",
+    "name": "Demo Staff",
+    "username": "staff",
+    "email": "staff@example.com",
+    "password": "staff123",
+    "role": "staff",
+    "register_no": "",
+    "department": "Administration",
+    "year": ""
+  },
+  {
+    "id": "u3",
+    "name": "Demo Admin",
+    "username": "admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "admin",
+    "register_no": "",
+    "department": "Administration",
+    "year": ""
+  }
+]
